@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AULA SC680 Control</title>
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='8' y='3' width='16' height='26' rx='8' fill='%23ff4757'/%3E%3Cpath d='M16 4v8' stroke='%23111' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"><span class="orb orb-a"></span><span class="orb orb-b"></span><span class="orb orb-c"></span></div>
+
+  <header class="topbar float">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div><strong>SC680</strong><small>AULA mouse control</small></div>
+    </div>
+    <label class="profile-pick">
+      <span class="sr-only">Profile</span>
+      <select id="profileSelect"></select>
+    </label>
+    <div class="device" id="deviceChip" role="status" aria-live="polite">
+      <span class="dot" id="statusDot"></span>
+      <span id="statusText">Not connected</span>
+      <span class="battery" id="battery" hidden>
+        <svg viewBox="0 0 36 36" aria-hidden="true"><circle class="trk" cx="18" cy="18" r="15"/><circle class="val" id="batteryRing" cx="18" cy="18" r="15"/></svg>
+        <span id="batteryText"></span>
+      </span>
+    </div>
+    <button class="btn primary" id="connectBtn">Connect mouse</button>
+  </header>
+
+  <nav class="rail float" aria-label="Sections">
+    <button class="tab" data-tab="performance" aria-current="page"><i data-icon="gauge"></i><span>Performance</span></button>
+    <button class="tab" data-tab="buttons"><i data-icon="mouse"></i><span>Buttons</span></button>
+    <button class="tab" data-tab="lighting"><i data-icon="sun"></i><span>Lighting</span></button>
+    <button class="tab" data-tab="macros"><i data-icon="bolt"></i><span>Macros</span></button>
+    <button class="tab" data-tab="sensor"><i data-icon="sliders"></i><span>Sensor &amp; power</span></button>
+    <button class="tab" data-tab="profiles"><i data-icon="layers"></i><span>Profiles</span></button>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <div class="notice float" id="unsupported" hidden></div>
+    <section id="tab-performance" class="page"></section>
+    <section id="tab-buttons" class="page" hidden></section>
+    <section id="tab-lighting" class="page" hidden></section>
+    <section id="tab-macros" class="page" hidden></section>
+    <section id="tab-sensor" class="page" hidden></section>
+    <section id="tab-profiles" class="page" hidden></section>
+  </main>
+
+  <div class="dock float" id="dock">
+    <div class="dock-info">
+      <span class="pulse" id="dirtyDot"></span>
+      <span id="dockText">Everything matches the mouse</span>
+    </div>
+    <div class="progress" id="progress" hidden><span id="progressBar"></span></div>
+    <button class="btn ghost" id="revertBtn">Undo changes</button>
+    <button class="btn primary" id="applyBtn">Apply to mouse</button>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <dialog id="modal" class="modal"><div id="modalBody"></div></dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
