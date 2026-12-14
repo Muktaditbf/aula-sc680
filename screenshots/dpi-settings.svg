@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450">
+  <rect width="1000" height="450" fill="#1a1a2e"/>
+  <rect x="20" y="20" width="960" height="410" rx="16" fill="#16213e"/>
+  <rect x="20" y="20" width="960" height="60" rx="16" fill="#0f3460"/>
+  <text x="50" y="58" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="600" fill="#ffffff">DPI &amp; Lighting</text>
+  <!-- DPI Stage Row -->
+  <text x="50" y="120" font-family="Arial" font-size="18" font-weight="600" fill="#e94560">8 DPI Stages</text>
+  <g transform="translate(50, 140)">
+    <rect width="120" height="60" rx="8" fill="#0f0f2e"/><text x="60" y="170" font-family="Arial" font-size="14" fill="#fff" text-anchor="middle">Stage 1<br/>400 DPI</text>
+    <rect x="140" y="0" width="120" height="60" rx="8" fill="#0f0f2e"/><text x="200" y="170" font-family="Arial" font-size="14" fill="#fff" text-anchor="middle">Stage 2<br/>800 DPI</text>
+    <rect x="280" y="0" width="120" height="60" rx="8" fill="#0f0f2e"/><text x="340" y="170" font-family="Arial" font-size="14" fill="#fff" text-anchor="middle">Stage 3<br/>1600 DPI</text>
+    <rect x="420" y="0" width="120" height="60" rx="8" fill="#0f0f2e"/><text x="480" y="170" font-family="Arial" font-size="14" fill="#fff" text-anchor="middle">Stage 4<br/>3200 DPI</text>
+    <rect x="560" y="0" width="120" height="60" rx="8" fill="#0f0f2e"/><text x="620" y="170" font-family="Arial" font-size="14" fill="#fff" text-anchor="middle">Stage 5<br/>6400 DPI</text>
+    <rect x="700" y="0" width="120" height="60" rx="8" fill="#0f0f2e"/><text x="760" y="170" font-family="Arial" font-size="14" fill="#fff" text-anchor="middle">Stage 6<br/>26000 DPI</text>
+    <rect x="840" y="0" width="120" height="60" rx="8" fill="#0f0f2e"/><text x="900" y="170" font-family="Arial" font-size="14" fill="#888" text-anchor="middle">Stage 7</text>
+    <rect x="980" y="0" width="120" height="60" rx="8" fill="#0f0f2e"/><text x="1040" y="170" font-family="Arial" font-size="14" fill="#888" text-anchor="middle">Stage 8</text>
+  </g>
+  <!-- Color Pickers -->
+  <text x="50" y="280" font-family="Arial" font-size="16" font-weight="600" fill="#ffffff">Colors per Stage</text>
+  <rect x="50" y="295" width="40" height="30" rx="4" fill="#ff0000"/>
+  <rect x="100" y="295" width="40" height="30" rx="4" fill="#00ff00"/>
+  <rect x="150" y="295" width="40" height="30" rx="4" fill="#0000ff"/>
+  <rect x="200" y="295" width="40" height="30" rx="4" fill="#ff00ff"/>
+  <rect x="250" y="295" width="40" height="30" rx="4" fill="#00ffff"/>
+  <rect x="300" y="295" width="40" height="30" rx="4" fill="#ffff00"/>
+  <rect x="350" y="295" width="40" height="30" rx="4" fill="#ff4000"/>
+  <rect x="400" y="295" width="40" height="30" rx="4" fill="#ffffff"/>
+  <!-- LOD, Ripple, etc -->
+  <rect x="50" y="350" width="260" height="60" rx="8" fill="#0f0f2e"/>
+  <text x="70" y="380" font-family="Arial" font-size="13" fill="#e94560">● LOD: High</text>
+  <rect x="70" y="385" width="60" height="24" rx="4" fill="#0f0f2e"/><text x="100" y="404" font-family="Arial" font-size="11" fill="#fff" text-anchor="middle">ripple off</text>
+  <rect x="170" y="385" width="120" height="24" rx="4" fill="#0f0f2e"/><text x="230" y="404" font-family="Arial" font-size="11" fill="#fff" text-anchor="middle">angle snap off</text>
+</svg>

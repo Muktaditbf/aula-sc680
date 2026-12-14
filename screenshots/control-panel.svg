@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450">
+  <rect width="1000" height="450" fill="#1a1a2e"/>
+  <rect x="20" y="20" width="960" height="410" rx="16" fill="#16213e"/>
+  <rect x="20" y="20" width="960" height="60" rx="16" fill="#0f3460"/>
+  <text x="50" y="58" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="600" fill="#ffffff">AULA SC680 Control</text>
+  <text x="950" y="58" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#e94560" text-anchor="end">● Connected</text>
+  <!-- DPI section -->
+  <rect x="40" y="100" width="290" height="140" rx="8" fill="#0f0f2e"/>
+  <text x="60" y="130" font-family="Arial,sans-serif" font-size="18" font-weight="600" fill="#e94560">DPI Stages</text>
+  <rect x="60" y="145" width="42" height="32" rx="6" fill="#ff0000"/><text x="81" y="167" font-family="Arial" font-size="12" fill="#fff" text-anchor="middle">1</text>
+  <rect x="110" y="145" width="42" height="32" rx="6" fill="#00ff00"/><text x="131" y="167" font-family="Arial" font-size="12" fill="#fff" text-anchor="middle">2</text>
+  <rect x="160" y="145" width="42" height="32" rx="6" fill="#0000ff"/><text x="181" y="167" font-family="Arial" font-size="12" fill="#fff" text-anchor="middle">3</text>
+  <rect x="210" y="145" width="42" height="32" rx="6" fill="#ff00ff"/><text x="231" y="167" font-family="Arial" font-size="12" fill="#fff" text-anchor="middle">4</text>
+  <text x="60" y="205" font-family="Arial" font-size="13" fill="#9a9ab8">400 · 800 · 1600 · 3200 DPI active</text>
+  <!-- Lighting section -->
+  <rect x="355" y="100" width="290" height="140" rx="8" fill="#0f0f2e"/>
+  <text x="375" y="130" font-family="Arial,sans-serif" font-size="18" font-weight="600" fill="#e94560">Lighting</text>
+  <rect x="375" y="145" width="250" height="36" rx="6" fill="#1f4068"/>
+  <text x="500" y="168" font-family="Arial" font-size="14" fill="#ffffff" text-anchor="middle">Breathing · Brightness 6</text>
+  <rect x="375" y="195" width="100" height="30" rx="15" fill="#e94560"/>
+  <text x="425" y="215" font-family="Arial" font-size="13" fill="#fff" text-anchor="middle">Apply</text>
+  <!-- Polling section -->
+  <rect x="670" y="100" width="290" height="140" rx="8" fill="#0f0f2e"/>
+  <text x="690" y="130" font-family="Arial,sans-serif" font-size="18" font-weight="600" fill="#e94560">Polling Rate</text>
+  <rect x="690" y="150" width="56" height="30" rx="6" fill="#1f4068"/><text x="718" y="170" font-family="Arial" font-size="13" fill="#fff" text-anchor="middle">125</text>
+  <rect x="754" y="150" width="56" height="30" rx="6" fill="#1f4068"/><text x="782" y="170" font-family="Arial" font-size="13" fill="#fff" text-anchor="middle">250</text>
+  <rect x="818" y="150" width="56" height="30" rx="6" fill="#1f4068"/><text x="846" y="170" font-family="Arial" font-size="13" fill="#fff" text-anchor="middle">500</text>
+  <rect x="882" y="150" width="56" height="30" rx="6" fill="#e94560"/><text x="910" y="170" font-family="Arial" font-size="13" fill="#fff" text-anchor="middle">1000</text>
+  <!-- Buttons section -->
+  <rect x="40" y="260" width="920" height="150" rx="8" fill="#0f0f2e"/>
+  <text x="60" y="290" font-family="Arial,sans-serif" font-size="18" font-weight="600" fill="#e94560">Button Remap</text>
+  <rect x="60" y="305" width="150" height="80" rx="8" fill="#16213e"/><text x="135" y="340" font-family="Arial" font-size="13" fill="#fff" text-anchor="middle">Left Click</text><text x="135" y="365" font-family="Arial" font-size="11" fill="#888" text-anchor="middle">Slot 0</text>
+  <rect x="230" y="305" width="150" height="80" rx="8" fill="#16213e"/><text x="305" y="340" font-family="Arial" font-size="13" fill="#fff" text-anchor="middle">Right Click</text><text x="305" y="365" font-family="Arial" font-size="11" fill="#888" text-anchor="middle">Slot 1</text>
+  <rect x="400" y="305" width="150" height="80" rx="8" fill="#16213e"/><text x="475" y="340" font-family="Arial" font-size="13" fill="#fff" text-anchor="middle">Wheel Click</text><text x="475" y="365" font-family="Arial" font-size="11" fill="#888" text-anchor="middle">Slot 2</text>
+  <rect x="570" y="305" width="150" height="80" rx="8" fill="#16213e"/><text x="645" y="340" font-family="Arial" font-size="13" fill="#fff" text-anchor="middle">DPI Button</text><text x="645" y="365" font-family="Arial" font-size="11" fill="#888" text-anchor="middle">Slot 3</text>
+  <rect x="740" y="305" width="150" height="80" rx="8" fill="#16213e"/><text x="815" y="340" font-family="Arial" font-size="13" fill="#fff" text-anchor="middle">Side Front</text><text x="815" y="365" font-family="Arial" font-size="11" fill="#888" text-anchor="middle">Slot 6</text>
+</svg>

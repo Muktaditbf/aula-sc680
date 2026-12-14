@@ -2,9 +2,9 @@
 
 **Browser-based control app for AULA SC680 mouse** - No drivers, no Wine, just WebHID in Chrome/Brave.
 
-![Mouse Control Interface](screenshots/control-panel.png)
-![DPI & Lighting Settings](screenshots/dpi-settings.png)
-![Button Remapping](screenshots/button-mapping.png)
+![Mouse Control Interface](screenshots/control-panel.svg)
+![DPI & Lighting Settings](screenshots/dpi-settings.svg)
+![Button Remapping](screenshots/button-mapping.svg)
 
 ## 🎯 Overview
 
@@ -18,11 +18,11 @@ A reverse-engineered WebHID application that provides full control over the AULA
 
 | Screenshot | Description |
 |-----------|-------------|
-| `screenshots/control-panel.png` | Main dashboard showing all adjustable parameters: DPI stages, polling rate, lighting controls, and profile selector |
-| `screenshots/dpi-settings.png` | DPI configuration interface with 8 stages, color picker, and on/off toggles per stage |
-| `screenshots/button-mapping.png` | Button remapping grid showing 18 slots with function assignments, modifiers, and key combos |
+| `screenshots/control-panel.svg` | Main dashboard showing all adjustable parameters: DPI stages, polling rate, lighting controls, and profile selector |
+| `screenshots/dpi-settings.svg` | DPI configuration interface with 8 stages, color picker, and on/off toggles per stage |
+| `screenshots/button-mapping.svg` | Button remapping grid showing 18 slots with function assignments, modifiers, and key combos |
 
-> **Note:** Screenshots directory added to repository. Add actual screenshots via: `mkdir -p screenshots && cp /path/to/screenshot.png screenshots/`
+> **Note:** Screenshots directory added to repository. Placeholder SVGs included; replace with real screenshots as desired.
 
 ## 🔧 Features
 
